@@ -19,5 +19,5 @@ Systems Engineering student at UNICA (Peru) building my path as a **frontend dev
 - **[portfolio](https://github.com/angel-isasi/portfolio)** `🟢 Live`: My personal site at angel-isasi.com.
 - **[La Silenciosa](https://lasilenciosa.com)** `🟢 Live`: Website for a real restaurant in Guatemala City, with menu, WhatsApp ordering and delivery links. Built with Next.js and CSS, deployed on Vercel (private repo)
 - **[word-masters](https://github.com/angel-isasi/word-masters)** `🟢 Live`: Wordle clone in HTML, CSS and JavaScript
-- **[sistema-turnos-unica](https://github.com/angel-isasi/sistema-turnos-unica)** `🚧 In progress`: University queue and ticket system built with React (frontend + architecture)
+- **[sistema-turnos-unica](https://github.com/angel-isasi/sistema-turnos-unica)** `🟢 Live`: Queue and ticket system for my university's offices, with roles, reports and an audit log. Built with React, FastAPI, AWS Lambda and DynamoDB, tested with pytest and GitHub Actions. [Try the live demo](https://sistema-turnos-unica.vercel.app)
 - **[pizza-order-app](https://github.com/angel-isasi/pizza-order-app)** `🚧 In progress`: Pizza ordering app built with React while taking Frontend Masters' Complete Intro to React
